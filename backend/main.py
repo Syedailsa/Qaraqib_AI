@@ -36,7 +36,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         'http://localhost:3000',
-        'https://zoom.us',           
+        'https://qaraqib.iccdtayyib.com',
+        'https://zoom.us',
         'https://marketplace.zoom.us'
     ],
     allow_credentials=True,
